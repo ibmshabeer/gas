@@ -1,0 +1,6 @@
+{
+  "name": "SMART IoT LED BLINKING MONITORING SYSTEM",
+  "description": "Real-time ESP32 DevKit V1 LED blinking monitor connected to ThingSpeak IoT Cloud Channel 3627130.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
